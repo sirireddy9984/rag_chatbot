@@ -1,0 +1,6 @@
+Sample farm report (made-up data for testing the chatbot)
+
+North Field covers 120 acres and grows corn. It used 340 gallons of fuel in May and 415 gallons in June.
+South Field covers 85 acres and grows soybeans. It used 210 gallons of fuel in May and 265 gallons in June.
+Fuel costs 4 dollars per gallon.
+The farm manager is Priya. The irrigation system is checked every Monday.

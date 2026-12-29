@@ -6,7 +6,7 @@ import streamlit as st
 PROJECT_ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(PROJECT_ROOT))
 
-from rag import retrieve, ask_ollama
+from rag import retrieve, ask_with_tools
 
 st.set_page_config(page_title="Free RAG Chatbot", layout="wide")
 st.title("📚 Free RAG Chatbot (Ollama + FAISS)")
@@ -35,8 +35,10 @@ if st.button("Ask") and question.strip():
 
     st.subheader("✅ Answer")
     try:
-        answer = ask_ollama(question, contexts)
-        st.write(answer)
+        result = ask_with_tools(question, contexts)
+        st.write(result["answer"])
+        for step in result["steps"]:
+            st.info(f"🔧 Used {step['tool']}: {step['arguments']} → {step['result']}")
     except Exception as e:
         st.error("Ollama error. Make sure Ollama is running and the model is pulled.")
         st.code(str(e))
