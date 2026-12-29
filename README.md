@@ -29,3 +29,25 @@ streamlit run app.py
 ```
 
 Run the tests with `pip install pytest`, then `python -m pytest`.
+
+## Evaluation
+`evaluation/run_eval.py` asks 20 questions with known answers, using three small made-up documents in `data/docs/`.
+
+Result on December 29, 2026, with `llama3.1:8b`:
+
+| Test | Score |
+|---|---|
+| Finding facts | 7/8 |
+| Math questions | 8/8 |
+| Saying "I don't know" when the answer is not there | 3/4 |
+| **Total** | **18/20** |
+
+The two misses:
+- **"On which day is the irrigation system checked?"** The search did not return the right document, so the model said it did not know.
+- **"Who owns the farm?"** The model correctly said the documents do not mention it, but the scoring only accepts the words "I don't know".
+
+This is a small test on simple documents, so results on other files may differ. To run it:
+```
+python ingest.py
+python evaluation/run_eval.py
+```

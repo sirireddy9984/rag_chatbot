@@ -1,0 +1,7 @@
+Sample equipment guide (made-up data for testing the chatbot)
+
+Red Tractor: bought in 2019 for 42000 dollars. It needs an oil change every 250 hours. Its fuel tank holds 60 gallons. It is mainly used for planting and for pulling the small trailer.
+Blue Tractor: bought in 2023 for 58000 dollars. It needs an oil change every 300 hours. Its fuel tank holds 75 gallons. It is mainly used for heavy tilling in spring and autumn.
+Sprayer: the tank holds 500 gallons of water. Rinse it with clean water after every use, and calibrate it every March before the first spraying.
+Harvester: the farm does not own a harvester. It is rented from Valley Rentals for 900 dollars per day and is booked for 6 days in October.
+Safety: the machine keys are kept in the office cabinet. Always switch the engine off before cleaning a machine. Report broken equipment to Marcus, the mechanic, on the same day.

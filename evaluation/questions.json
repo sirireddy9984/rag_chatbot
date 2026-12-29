@@ -1,0 +1,122 @@
+[
+  {
+    "type": "lookup",
+    "question": "Who is the farm manager?",
+    "expected": "Priya",
+    "source": "sample_farm_report.txt"
+  },
+  {
+    "type": "lookup",
+    "question": "What crop does South Field grow?",
+    "expected": "soybeans",
+    "source": "sample_farm_report.txt"
+  },
+  {
+    "type": "lookup",
+    "question": "On which day is the irrigation system checked?",
+    "expected": "Monday",
+    "source": "sample_farm_report.txt"
+  },
+  {
+    "type": "lookup",
+    "question": "Who should I report broken equipment to?",
+    "expected": "Marcus",
+    "source": "sample_equipment_guide.txt"
+  },
+  {
+    "type": "lookup",
+    "question": "How often does the Blue Tractor need an oil change?",
+    "expected": "300",
+    "source": "sample_equipment_guide.txt"
+  },
+  {
+    "type": "lookup",
+    "question": "Which company is the harvester rented from?",
+    "expected": "Valley Rentals",
+    "source": "sample_equipment_guide.txt"
+  },
+  {
+    "type": "lookup",
+    "question": "Who leads the irrigation team?",
+    "expected": "Omar",
+    "source": "sample_team_handbook.txt"
+  },
+  {
+    "type": "lookup",
+    "question": "What time does the work day start?",
+    "expected": "7",
+    "source": "sample_team_handbook.txt"
+  },
+  {
+    "type": "math",
+    "question": "How much fuel did North Field use in May and June combined?",
+    "expected": "755",
+    "source": "sample_farm_report.txt"
+  },
+  {
+    "type": "math",
+    "question": "What was the total cost of fuel for South Field in June?",
+    "expected": "1060",
+    "source": "sample_farm_report.txt"
+  },
+  {
+    "type": "math",
+    "question": "How many gallons of fuel did both fields use together in June?",
+    "expected": "680",
+    "source": "sample_farm_report.txt"
+  },
+  {
+    "type": "math",
+    "question": "How many acres do North Field and South Field cover in total?",
+    "expected": "205",
+    "source": "sample_farm_report.txt"
+  },
+  {
+    "type": "math",
+    "question": "How much more did the Blue Tractor cost than the Red Tractor?",
+    "expected": "16000",
+    "source": "sample_equipment_guide.txt"
+  },
+  {
+    "type": "math",
+    "question": "What is the total cost of renting the harvester in October?",
+    "expected": "5400",
+    "source": "sample_equipment_guide.txt"
+  },
+  {
+    "type": "math",
+    "question": "How many workers does the farm have in total?",
+    "expected": "13",
+    "source": "sample_team_handbook.txt"
+  },
+  {
+    "type": "math",
+    "question": "How much does a seasonal worker earn in one full work day?",
+    "expected": "136",
+    "source": "sample_team_handbook.txt"
+  },
+  {
+    "type": "not_in_documents",
+    "question": "How many cows does the farm have?",
+    "expected": "don't know",
+    "source": null
+  },
+  {
+    "type": "not_in_documents",
+    "question": "How much rain fell in June?",
+    "expected": "don't know",
+    "source": null
+  },
+  {
+    "type": "not_in_documents",
+    "question": "Who owns the farm?",
+    "expected": "don't know",
+    "source": null
+  },
+  {
+    "type": "not_in_documents",
+    "question": "What is the phone number of Valley Rentals?",
+    "expected": "don't know",
+    "source": null
+  }
+]

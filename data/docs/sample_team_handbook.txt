@@ -1,0 +1,7 @@
+Sample team handbook (made-up data for testing the chatbot)
+
+The farm has 8 full-time workers and 5 seasonal workers. Full-time workers are paid 22 dollars per hour. Seasonal workers are paid 17 dollars per hour.
+The work day starts at 7 AM and has 8 paid working hours. Lunch is at noon and lasts 30 minutes. It is not part of the paid hours.
+Elena leads the planting team, which has 4 people. Omar leads the irrigation team, which has 3 people. Everyone else helps where they are needed most.
+Safety training is held on the first Monday of April and is required for every worker, including seasonal workers. Workers who miss it must take it before using any machine.
+Wages are paid every second Friday. Tell the team leader before 6 AM if you are sick, so that the day's work can be planned again.
